@@ -1,0 +1,7 @@
+﻿.vscode/
+video/
+.env
+*.log
+vendor/
+.DS_Store
+Thumbs.db
